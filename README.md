@@ -18,7 +18,7 @@ A free-tier Google Colab notebook that runs a 4-bit Qwen2.5-7B model with retrie
 
 ## Repository Contents
 - `SEB_RAG_Colab.ipynb` — ready-to-run notebook
-- Add your own `knowledge_base.json` and `faiss_index.bin` as needed
+- `knowledge_base.json` and `faiss_index.bin`
 
 ## Notes
 - Free Colab sessions are ephemeral. The knowledge base and FAISS index must be reloaded from Drive each session.
